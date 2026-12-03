@@ -1,0 +1,26 @@
+# Ignore large sequencing data, alignments, references, and intermediate files
+raw_data/
+trimmed/
+aligned/
+ref/
+variants/
+snpeff_db/
+qc_reports/
+
+# Ignore temporary troubleshooting scripts
+fix_*.sh
+run_fix1.sh
+
+# Ignore large genomic file types anywhere
+*.fastq
+*.fastq.gz
+*.sam
+*.bam
+*.bai
+*.vcf
+*.vcf.gz
+*.csi
+*.fasta
+*.fa
+*.gff
+*.zip
